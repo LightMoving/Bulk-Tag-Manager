@@ -1,6 +1,10 @@
-![Bulk-Tag-Manager](assets/banner-1544x500.png)
+![LightMoving Bulk Tag Manager](./assets/banner-1544x500.png)
 
-# Bulk Tag Manager for WordPress
+# LightMoving Bulk Tag Manager
+
+### Bulk Access Tag Management for Memberium & Keap
+
+**Extend access. Preserve existing permissions.**
 
 ![Version](https://img.shields.io/badge/Version-1.3.1-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-blue)
@@ -8,6 +12,8 @@
 ![License](https://img.shields.io/badge/License-GPLv2%2B-green)
 ![Memberium](https://img.shields.io/badge/Integration-Memberium-blue)
 ![Keap](https://img.shields.io/badge/Integration-Keap-green)
+
+Developed by **Debo Grim | LightMoving**
 
 ---
 
