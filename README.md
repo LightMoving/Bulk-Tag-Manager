@@ -1,3 +1,7 @@
+![Bulk Tag Manager](assets/banner-1544x500.png)
+
+# LightMoving — Bulk Tag Manager for WordPress
+
 ![Version](https://img.shields.io/badge/Version-1.3.1-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-blue)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4)
