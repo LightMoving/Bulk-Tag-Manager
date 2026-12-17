@@ -1,4 +1,4 @@
-![Bulk-Tag-Manager](assets/Banner-1544x500.png)
+![Bulk-Tag-Manager](assets/banner-1544x500.png)
 
 # Bulk Tag Manager for WordPress
 
